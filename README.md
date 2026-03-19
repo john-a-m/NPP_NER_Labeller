@@ -1,7 +1,7 @@
 # NPP_NER_Labeller
 A Notepad++ PythonScript Plugin that creates JSONL files for training NER models (useful with spacy).
 
-This plugin was [created using ChatGPT](https://chatgpt.com/c/69bc7415-225c-83e8-9777-6e709f48f28a).
+This plugin was [created using ChatGPT](https://chatgpt.com/share/69bc85fa-a91c-800e-b046-83194ebe443e).
 
 ### Setup Instructions
 1. Install the "Python Script" plugin in Notepad++ (Plugins > Plugins Admin... > Check the box next to "PythonScript" > Install)
